@@ -1,1 +1,38 @@
 
+[
+  {
+    "id": "evade_godot",
+    "title": "Evade",
+    "type": "godot",
+    "version": "0.0.1",
+    "description": "Evade Copy BETA",
+    "url": "https://raw.githubusercontent.com/lazykomedian/blueland/main/evade_godot.zip",
+    "executable": "evade.exe"
+  },
+  {
+    "id": "sea_of_blades",
+    "title": "Sea of Blades",
+    "type": "godot",
+    "version": "0.6.4",
+    "description": "Fase 6_4 do Sea of Blades.",
+    "url": "https://raw.githubusercontent.com/lazykomedian/blueland/main/sea-of-blades-fase6_4.zip",
+    "executable": "SeaOfBlades.exe"
+  },
+  {
+    "id": "bluecore_adventures_64",
+    "title": "Bluecore Adventures 64",
+    "type": "godot",
+    "version": "0.0.1",
+    "description": "Fase BETA do BLUECORE 64.",
+    "url": "https://raw.githubusercontent.com/lazykomedian/blueland/main/bluecore_adventures_64.zip",
+    "executable": "bluecore_adventures_64.exe"
+  },
+  {
+    "id": "dino_presidente_3d_web",
+    "title": "Dino Presidente 3D",
+    "type": "web",
+    "version": "0.8.0",
+    "description": "Joga direto no navegador.",
+    "url": "https://lazykomedian.github.io/blueland/web/Dino_Presidente_3D_v8.html"
+  }
+]
