@@ -44,8 +44,27 @@
     "title": "Dino Presidente 3D",
     "type": "web",
     "version": "0.8.0",
-    "description": "Joga direto no navegador.",
+    "developer": "bluecore / breezy & lazyboei",
+    "genre": "Runner",
+    "release_date": "??/12/2026",
+    "description": "Jogue com Favos e monte no Tall-kay contra o sistema de lules!",
+    "long_description": "QUE.\nQUE.\nQUE.\nQUE.\nQUE.\nQUE.\nQUE.\nQUE.\nQUE.",
+    "icon": "https://preview.redd.it/flavio-hipot%C3%A9tico-%C3%A9-muito-mais-forte-que-o-bolsonaro-v0-svwnydemgpth1.jpeg?width=1233&format=pjpg&auto=webp&s=0790a038d2d60b2527714edc70ca6d1fc4e0a0b6",
+    "url": "https://lazykomedian.github.io/blueland/web/Dino_Presidente_3D_v8.html",
     "fullscreen": true,
-    "url": "https://lazykomedian.github.io/blueland/web/Dino_Presidente_3D_v8.html"
+    "min_requirements": {
+      "os": "QUE",
+      "cpu": "QUE",
+      "ram": "QUE",
+      "gpu": "QUE",
+      "storage": "QUE"
+    },
+    "rec_requirements": {
+      "os": "QUE",
+      "cpu": "QUE",
+      "ram": "QUE",
+      "gpu": "QUE",
+      "storage": "QUE"
+    }
   }
 ]
