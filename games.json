@@ -33,6 +33,7 @@
     "type": "web",
     "version": "0.8.0",
     "description": "Joga direto no navegador.",
+	"fullscreen": true,
     "url": "https://lazykomedian.github.io/blueland/web/Dino_Presidente_3D_v8.html"
   }
 ]
