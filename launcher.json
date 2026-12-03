@@ -1,9 +1,9 @@
 {
-  "version": "1.0.2",
-  "url": "https://github.com/lazykomedian/blueland/releases/download/launcher-v1.0.2/blueland.exe",
-  "sha256": "ca84e650fe5a8fa15a8e08c17228b24e8a3a6f1e24ea824340d1e57c66c740f3",
-  "size": 24395414,
-  "notes": "nova versão de teste v1.0.2",
-  "published": "02/12/2026 22:18",
+  "version": "1.0.3",
+  "url": "https://github.com/lazykomedian/blueland/releases/download/launcher-v1.0.3/blueland.exe",
+  "sha256": "6d771876678d15d3c519bee82b4ce29bcf98dae348dcbad49f28766d84f5f595",
+  "size": 24442133,
+  "notes": "-Sons novos,\n-Efeitos de transição,\n-Borda,\n-Páginas\nE mais!",
+  "published": "03/12/2026 16:52",
   "published_by": "lazyboei"
 }
