@@ -1,12 +1,17 @@
 [
   {
     "id": "evade_godot",
-    "title": "Evade",
+    "title": "Grupo da Família",
     "type": "godot",
     "version": "0.0.1",
-    "description": "Evade Copy BETA",
-    "url": "https://raw.githubusercontent.com/lazykomedian/blueland/main/evade_godot.zip",
-    "executable": "evade.exe"
+    "developer": "bluecore / lazyboei",
+    "genre": "Terror",
+    "release_date": "??/??/??",
+    "description": "QUE. EGOR. O MAIS EGOISTA. GAMEPLAYRJ. FAFUDO. BABU BRANCO. VANADIO.",
+    "long_description": "QUE. EGOR. O MAIS EGOISTA. GAMEPLAYRJ. FAFUDO. BABU BRANCO. VANADIO.\nQUE. EGOR. O MAIS EGOISTA. GAMEPLAYRJ. FAFUDO. BABU BRANCO. VANADIO.\nQUE. EGOR. O MAIS EGOISTA. GAMEPLAYRJ. FAFUDO. BABU BRANCO. VANADIO.\nQUE. EGOR. O MAIS EGOISTA. GAMEPLAYRJ. FAFUDO. BABU BRANCO. VANADIO.\nQUE. EGOR. O MAIS EGOISTA. GAMEPLAYRJ. FAFUDO. BABU BRANCO. VANADIO.\nQUE. EGOR. O MAIS EGOISTA. GAMEPLAYRJ. FAFUDO. BABU BRANCO. VANADIO.\nQUE. EGOR. O MAIS EGOISTA. GAMEPLAYRJ. FAFUDO. BABU BRANCO. VANADIO.",
+    "icon": "https://media1.tenor.com/m/NxR4B0opMmQAAAAd/scorp-ion.gif",
+    "url": "https://raw.githubusercontent.com/lazykomedian/blueland/main/grupo_da_familia.zip",
+    "executable": "grupodafamilia.exe"
   },
   {
     "id": "sea_of_blades",
