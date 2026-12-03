@@ -13,9 +13,20 @@
     "title": "Sea of Blades",
     "type": "godot",
     "version": "0.6.4",
-    "description": "Fase 6_4 do Sea of Blades.",
+    "developer": "bluecore / lazyboei",
+    "genre": "Hero Shooter",
+    "release_date": "??/??/????",
+    "description": "Piratas vs Ninjas",
+    "long_description": "5v5 insano, jogue com amigos, ria porem com moderaçao.",
+    "icon": "https://img.tapimg.net/market/images/9bc531468d1bf8b8e8935b9d09b7ebd0.png?imageView2/2/w/720/h/720/q/80/format/jpg/interlace/1/ignore-error/1&t=1",
     "url": "https://raw.githubusercontent.com/lazykomedian/blueland/main/sea-of-blades-fase6_4.zip",
-    "executable": "SeaOfBlades.exe"
+    "executable": "SeaOfBlades.exe",
+    "min_requirements": {
+      "storage": "~70mb"
+    },
+    "rec_requirements": {
+      "storage": "~70mb"
+    }
   },
   {
     "id": "bluecore_adventures_64",
