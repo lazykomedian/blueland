@@ -3,18 +3,21 @@
     "date": "02/12/2026",
     "tag": "UPDATE LAUNCHER (V 0.0.3)",
     "title": "Novo estética pro launcher",
-    "body": "Todos os botões, janelas, e novas abas foram mexidas e adicionadas."
+    "body": "Todos os botões, janelas, e novas abas foram mexidas e adicionadas.",
+    "id": "n7801cd1c"
   },
   {
     "date": "02/12/2026",
     "tag": "UPDATE INICIAL",
     "title": "Novo Blueland Launcher",
-    "body": "Agora com abas de Início, Jogos, Novidades e Configurações, além de suporte a jogos Godot e Web em tela cheia."
+    "body": "Agora com abas de Início, Jogos, Novidades e Configurações, além de suporte a jogos Godot e Web em tela cheia.",
+    "id": "n50109bb6"
   },
   {
     "date": "02/12/2026",
     "tag": "JOGOS",
-    "title": "Catálogo inicial no ar",
-    "body": "Evade, Sea of Blades, Bluecore Adventures 64 e Dino Presidente 3D já podem ser acessados pelo hub."
+    "title": "Catálogo inicial no ar (v1.0.0)",
+    "body": "Evade, Sea of Blades, Bluecore Adventures 64 e Dino Presidente 3D já podem ser acessados pelo hub.",
+    "id": "n2a7bf672"
   }
 ]
