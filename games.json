@@ -134,11 +134,12 @@
     "type": "web",
     "version": "0.8.0",
     "developer": "bluecore / breezy & lazyboei",
-    "genre": "Runner",
-    "release_date": "??/12/2026",
+    "genre": "Runner / Terror Psicológico",
+    "status": "new",
+    "release_date": "03/12/2026",
     "description": "Jogue com Favos e monte no Tall-kay contra o sistema de lules!",
     "long_description": "QUE.\nQUE.\nQUE.\nQUE.\nQUE.\nQUE.\nQUE.\nQUE.\nQUE.",
-    "icon": "https://preview.redd.it/flavio-hipot%C3%A9tico-%C3%A9-muito-mais-forte-que-o-bolsonaro-v0-svwnydemgpth1.jpeg?width=1233&format=pjpg&auto=webp&s=0790a038d2d60b2527714edc70ca6d1fc4e0a0b6",
+    "icon": "https://github.com/lazykomedian/blueland/blob/main/imgs-icon/dino3dpresidenteicon.png",
     "url": "https://lazykomedian.github.io/blueland/web/Dino_Presidente_3D_v8.html",
     "fullscreen": true,
     "min_requirements": {
@@ -154,6 +155,20 @@
       "ram": "QUE",
       "gpu": "QUE",
       "storage": "QUE"
-    }
+    },
+    "screenshots": [
+      "https://github.com/lazykomedian/blueland/blob/main/imgs-carrousel/dp3d/91e7a38a-fca6-433f-be02-a89a42604931.png",
+      "https://github.com/lazykomedian/blueland/blob/main/imgs-carrousel/dp3d/c370b1b7-acd7-4a6e-b207-d60cf09f4f82.png",
+      "https://github.com/lazykomedian/blueland/blob/main/imgs-carrousel/dp3d/e5ba0a3b-942f-430c-ae62-6065a1b60e51.png"
+    ],
+    "patch_notes": [
+      {
+        "version": "0.8.0",
+        "date": "03/12/2026 / - Lançamento Oficial!",
+        "notes": [
+          ""
+        ]
+      }
+    ]
   }
 ]
