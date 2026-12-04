@@ -54,7 +54,7 @@
     "release_date": "03/12/2026",
     "description": "Sem tempo pra hesitar: mire, avance, encadeie habilidades e prove quem domina o campo de batalha.",
     "long_description": "SEA OF BLADES é um hero shooter competitivo 5v5 onde a pólvora e o caos dos piratas colidem com a furtividade e a letalidade dos ninjas.Escolha seu herói, domine kits únicos de habilidades e entre em confrontos rápidos e cheios de estilo — do pistoleiro debochado Diego Vento-Sul com suas pistolas gêmeas e gole de rum ao shinobi silencioso Kuroha com shurikens envenenadas, bombas de fumaça e caçada letal. Em arenas dinâmicas que misturam mares, docas, telhados e sombras, cada equipe precisa combinar mobilidade, controle de área e ultimates decisivos para virar o jogo.   Sem tempo pra hesitar: mire, avance, encadeie habilidades e prove quem domina o campo de batalha.Quer uma",
-    "icon": "https://i.imgur.com/sqdJT3a.png",
+    "icon": "https://github.com/lazykomedian/blueland/blob/main/imgs-icon/sea-of-blades-icon.png",
     "url": "https://raw.githubusercontent.com/lazykomedian/blueland/main/sea-of-blades-fase6_4.zip",
     "executable": "Sea Of Blades.exe",
     "size": 41042321,
@@ -73,9 +73,9 @@
       "storage": "~100mb"
     },
     "screenshots": [
-      "https://imgur.com/xdqRDdZ.png",
-      "https://imgur.com/cGi0mCi.png",
-      "https://imgur.com/mD5Lm0p.png"
+      "https://github.com/lazykomedian/blueland/blob/main/imgs-carrousel/sob/image1.png",
+      "https://github.com/lazykomedian/blueland/blob/main/imgs-carrousel/sob/image2.png",
+      "https://github.com/lazykomedian/blueland/blob/main/imgs-carrousel/sob/image3.png"
     ],
     "patch_notes": [
       {
