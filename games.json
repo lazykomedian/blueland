@@ -10,7 +10,7 @@
     "release_date": "03/12/2026",
     "description": "você foi adicionado ao grupo. deseja ver mais?",
     "long_description": "GRUPO DA FAMÍLIA é um jogo de terror e fuga frenética em estilo PSX, inspirado em Evade.\n\nEsqueça as correntes de bom dia: aqui, cada figurinha cursed e meme doentio do zap ganhou corpo e saiu caçando você. Em mapas fechados e escuros com visual granulado de PS1, velocidade alta e jumpscares sem aviso, você precisa correr, desviar, usar dash e resgatar aliados enquanto entidades bizarras vêm atrás de você — incluindo o \"que\", Gameplayrj, Broly fafudo, Egor, o egoísta e outros monstros saídos do fundo do poço do chat.\n\nÉ correr, sobreviver à rodada e tentar não virar a próxima figurinha.",
-    "icon": "https://i.imgur.com/VF6yakZ.png",
+    "icon": "https://raw.githubusercontent.com/lazykomedian/blueland/main/images/evade_godot/icon_9a54dc73da.png",
     "url": "https://raw.githubusercontent.com/lazykomedian/blueland/main/grupo_da_familia.zip",
     "executable": "Grupo da Família.exe",
     "size": 36306681,
@@ -29,9 +29,9 @@
       "storage": "102MB"
     },
     "screenshots": [
-      "https://github.com/lazykomedian/blueland/blob/main/imgs-carrousel/gdf/image1.png",
-      "https://github.com/lazykomedian/blueland/blob/main/imgs-carrousel/gdf/image2.png",
-      "https://github.com/lazykomedian/blueland/blob/main/imgs-carrousel/gdf/image3.png"
+      "https://raw.githubusercontent.com/lazykomedian/blueland/main/images/evade_godot/shot_f84c1a4ff9.png",
+      "https://raw.githubusercontent.com/lazykomedian/blueland/main/images/evade_godot/shot_5b395d8f81.png",
+      "https://raw.githubusercontent.com/lazykomedian/blueland/main/images/evade_godot/shot_cfcb72212a.png"
     ],
     "patch_notes": [
       {
