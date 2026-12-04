@@ -95,7 +95,7 @@
     "status": "soon",
     "release_date": "??/??/??",
     "description": "Conheça a turma do Bluecore, nesse jogo inspirado em Super Mario 64, 2.5D!",
-    "icon": "https://github.com/lazykomedian/blueland/blob/main/imgs-icon/bluecoreadv64-icon.png",
+    "icon": "https://raw.githubusercontent.com/lazykomedian/blueland/main/images/bluecore_adventures_64/icon_1faf1d4315.png",
     "url": "https://raw.githubusercontent.com/lazykomedian/blueland/main/bluecore_adventures_64.zip",
     "executable": "bluecore_adventures_64.exe",
     "min_requirements": {
@@ -113,10 +113,10 @@
       "storage": "~100mB"
     },
     "screenshots": [
-      "https://github.com/lazykomedian/blueland/blob/main/imgs-carrousel/ba64/image1.png",
-      "https://github.com/lazykomedian/blueland/blob/main/imgs-carrousel/ba64/image2.png",
-      "https://github.com/lazykomedian/blueland/blob/main/imgs-carrousel/ba64/image3.png",
-      "https://github.com/lazykomedian/blueland/blob/main/imgs-carrousel/ba64/image4.png"
+      "https://raw.githubusercontent.com/lazykomedian/blueland/main/images/bluecore_adventures_64/shot_dd938ec3a7.png",
+      "https://raw.githubusercontent.com/lazykomedian/blueland/main/images/bluecore_adventures_64/shot_f0f54d1001.png",
+      "https://raw.githubusercontent.com/lazykomedian/blueland/main/images/bluecore_adventures_64/shot_b288585f2f.png",
+      "https://raw.githubusercontent.com/lazykomedian/blueland/main/images/bluecore_adventures_64/shot_dc6460abdb.png"
     ],
     "patch_notes": [
       {
