@@ -139,7 +139,7 @@
     "release_date": "03/12/2026",
     "description": "Jogue com Favos e monte no Tall-kay contra o sistema de lules!",
     "long_description": "QUE.\nQUE.\nQUE.\nQUE.\nQUE.\nQUE.\nQUE.\nQUE.\nQUE.",
-    "icon": "https://github.com/lazykomedian/blueland/blob/main/imgs-icon/dino3dpresidenteicon.png",
+    "icon": "https://raw.githubusercontent.com/lazykomedian/blueland/main/images/dino_presidente_3d_web/icon_126d6e359d.png",
     "url": "https://lazykomedian.github.io/blueland/web/Dino_Presidente_3D_v8.html",
     "fullscreen": true,
     "min_requirements": {
@@ -157,9 +157,9 @@
       "storage": "QUE"
     },
     "screenshots": [
-      "https://github.com/lazykomedian/blueland/blob/main/imgs-carrousel/dp3d/91e7a38a-fca6-433f-be02-a89a42604931.png",
-      "https://github.com/lazykomedian/blueland/blob/main/imgs-carrousel/dp3d/c370b1b7-acd7-4a6e-b207-d60cf09f4f82.png",
-      "https://github.com/lazykomedian/blueland/blob/main/imgs-carrousel/dp3d/e5ba0a3b-942f-430c-ae62-6065a1b60e51.png"
+      "https://raw.githubusercontent.com/lazykomedian/blueland/main/images/dino_presidente_3d_web/shot_607fd05bce.png",
+      "https://raw.githubusercontent.com/lazykomedian/blueland/main/images/dino_presidente_3d_web/shot_1f217a77d7.png",
+      "https://raw.githubusercontent.com/lazykomedian/blueland/main/images/dino_presidente_3d_web/shot_7ffc80285e.png"
     ],
     "patch_notes": [
       {
