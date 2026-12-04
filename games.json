@@ -3,15 +3,45 @@
     "id": "evade_godot",
     "title": "Grupo da Família",
     "type": "godot",
-    "version": "0.0.1",
+    "version": "0.6.0",
     "developer": "bluecore / lazyboei",
     "genre": "Terror",
-    "release_date": "??/??/??",
-    "description": "QUE. EGOR. O MAIS EGOISTA. GAMEPLAYRJ. FAFUDO. BABU BRANCO. VANADIO.",
-    "long_description": "QUE. EGOR. O MAIS EGOISTA. GAMEPLAYRJ. FAFUDO. BABU BRANCO. VANADIO.\nQUE. EGOR. O MAIS EGOISTA. GAMEPLAYRJ. FAFUDO. BABU BRANCO. VANADIO.\nQUE. EGOR. O MAIS EGOISTA. GAMEPLAYRJ. FAFUDO. BABU BRANCO. VANADIO.\nQUE. EGOR. O MAIS EGOISTA. GAMEPLAYRJ. FAFUDO. BABU BRANCO. VANADIO.\nQUE. EGOR. O MAIS EGOISTA. GAMEPLAYRJ. FAFUDO. BABU BRANCO. VANADIO.\nQUE. EGOR. O MAIS EGOISTA. GAMEPLAYRJ. FAFUDO. BABU BRANCO. VANADIO.\nQUE. EGOR. O MAIS EGOISTA. GAMEPLAYRJ. FAFUDO. BABU BRANCO. VANADIO.",
-    "icon": "https://media1.tenor.com/m/NxR4B0opMmQAAAAd/scorp-ion.gif",
+    "status": "beta",
+    "release_date": "03/12/2026",
+    "description": "você foi adicionado ao grupo. deseja ver mais?",
+    "long_description": "GRUPO DA FAMÍLIA é um jogo de terror e fuga frenética em estilo PSX, inspirado em Evade.\n\nEsqueça as correntes de bom dia: aqui, cada figurinha cursed e meme doentio do zap ganhou corpo e saiu caçando você. Em mapas fechados e escuros com visual granulado de PS1, velocidade alta e jumpscares sem aviso, você precisa correr, desviar, usar dash e resgatar aliados enquanto entidades bizarras vêm atrás de você — incluindo o \"que\", Gameplayrj, Broly fafudo, Egor, o egoísta e outros monstros saídos do fundo do poço do chat.\n\nÉ correr, sobreviver à rodada e tentar não virar a próxima figurinha.",
+    "icon": "https://i.imgur.com/VF6yakZ.png",
     "url": "https://raw.githubusercontent.com/lazykomedian/blueland/main/grupo_da_familia.zip",
-    "executable": "grupodafamilia.exe"
+    "executable": "Grupo da Família.exe",
+    "size": 36306681,
+    "min_requirements": {
+      "os": "Windows 10",
+      "cpu": "Intel / AMD",
+      "ram": "6GB RAM",
+      "gpu": "/--------------------------------/---------------------------/-----------------------------/---------",
+      "storage": "102MB"
+    },
+    "rec_requirements": {
+      "os": "Windows 10 / Windows 11",
+      "cpu": "Intel / AMD",
+      "ram": "12 GB RAM",
+      "gpu": "/--------------------------------/---------------------------/-----------------------------/---------",
+      "storage": "102MB"
+    },
+    "screenshots": [
+      "https://imgur.com/T7n21ry.png",
+      "https://imgur.com/hayEh61.png",
+      "https://imgur.com/HjK3od4.png"
+    ],
+    "patch_notes": [
+      {
+        "version": "0.6.0",
+        "date": "03/12/2026 / - Nextbots (Egor, Egoista, Vanádio, Gameplayrj, Babu Branco, QUE)",
+        "notes": [
+          ""
+        ]
+      }
+    ]
   },
   {
     "id": "sea_of_blades",
