@@ -92,20 +92,41 @@
     "version": "0.3.3",
     "developer": "bluecore / lazyboei & breezy",
     "genre": "Aventura/Ação",
+    "status": "soon",
     "release_date": "??/??/??",
-    "description": "JOGUE, INTERAJA, EXPLORE.",
-    "long_description": "8 mundos diferentes para explorar\nVisual 2.5D com pixel-art",
-    "icon": "https://i.pinimg.com/736x/c0/d1/93/c0d19354e596917fb5282c1e072d001b.jpg",
+    "description": "Conheça a turma do Bluecore, nesse jogo inspirado em Super Mario 64, 2.5D!",
+    "icon": "https://github.com/lazykomedian/blueland/blob/main/imgs-icon/bluecoreadv64-icon.png",
     "url": "https://raw.githubusercontent.com/lazykomedian/blueland/main/bluecore_adventures_64.zip",
     "executable": "bluecore_adventures_64.exe",
     "min_requirements": {
       "os": "Windows / macOs & linux [NO-TEST]",
-      "storage": "~30mB"
+      "cpu": "[NO-TEST]",
+      "ram": "[NO-TEST]",
+      "gpu": "[NO-TEST]",
+      "storage": "~100mB"
     },
     "rec_requirements": {
       "os": "Windows / macOs & linux [NO-TEST]",
-      "storage": "~30mB"
-    }
+      "cpu": "[NO-TEST]",
+      "ram": "[NO-TEST]",
+      "gpu": "[NO-TEST]",
+      "storage": "~100mB"
+    },
+    "screenshots": [
+      "https://github.com/lazykomedian/blueland/blob/main/imgs-carrousel/ba64/image1.png",
+      "https://github.com/lazykomedian/blueland/blob/main/imgs-carrousel/ba64/image2.png",
+      "https://github.com/lazykomedian/blueland/blob/main/imgs-carrousel/ba64/image3.png",
+      "https://github.com/lazykomedian/blueland/blob/main/imgs-carrousel/ba64/image4.png"
+    ],
+    "patch_notes": [
+      {
+        "version": "0.3.3",
+        "date": "03/12/2026 / Em breve.",
+        "notes": [
+          ""
+        ]
+      }
+    ]
   },
   {
     "id": "dino_presidente_3d_web",
