@@ -1,9 +1,9 @@
 {
-  "version": "1.0.8",
-  "url": "https://github.com/lazykomedian/blueland/releases/download/launcher-v1.0.8/blueland.exe",
-  "sha256": "4c8c8f87d9c459690f68f996ddd85d000631a7c24e2b4e36638d136774fe8007",
-  "size": 39025028,
-  "notes": "Bug fixes ao abrir o launcher",
-  "published": "04/12/2026 19:05",
+  "version": "1.1.1",
+  "url": "https://github.com/lazykomedian/blueland/releases/download/launcher-v1.1.1/blueland.exe",
+  "sha256": "aa33ab37f45ddad00e7c7e10017aab7633c1c07dbaad75c0ccab9444449be5e6",
+  "size": 39048194,
+  "notes": "- Feed novo (reposts),\n- Perfil novo\n- Contato do blueland",
+  "published": "05/12/2026 14:48",
   "published_by": "lazyboei"
 }
